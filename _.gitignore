@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+venv/
+
+# Local history database (contains analyzed email text)
+*.db
+
+# Dataset files (download separately, see README)
+data.csv
+spam.csv
+SMSSpamCollection
